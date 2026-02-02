@@ -1,0 +1,5 @@
+- [x] Fix add_leave.php insert statement to use correct column names (start_date, end_date) and remove 'address' from insert
+- [x] Update admin_leave.php to query 'leave_details' table joined with 'employee' table for employee names
+- [x] Update admin_leave.php to use correct column names (leave_id, start_date, end_date)
+- [x] Update admin_leave.php status updates to use 'approved'/'rejected' instead of 'Approved'/'Rejected'
+- [ ] Test the connection by applying a leave and checking admin page
